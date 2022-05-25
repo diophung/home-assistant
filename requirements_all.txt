@@ -28,7 +28,7 @@ DoorBirdPy==0.0.4
 PyISY==1.0.8
 
 # homeassistant.components.notify.html5
-PyJWT==1.5.3
+PyJWT==2.4.0
 
 # homeassistant.components.sensor.mvglive
 PyMVGLive==1.1.4
