@@ -486,7 +486,7 @@ nsapi==2.7.4
 
 # homeassistant.components.binary_sensor.trend
 # homeassistant.components.image_processing.opencv
-numpy==1.13.3
+numpy==1.22.0
 
 # homeassistant.components.google
 oauth2client==4.0.0
