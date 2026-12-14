@@ -1,12 +1,12 @@
 # Home Assistant core
-requests==2.18.4
+requests==2.32.5
 pyyaml>=3.11,<4
 pytz>=2017.02
 pip>=8.0.3
 jinja2>=2.9.6
 voluptuous==0.10.5
 typing>=3,<4
-aiohttp==2.3.1
+aiohttp==3.12.15
 async_timeout==2.0.0
 chardet==3.0.4
 astral==1.4
@@ -28,7 +28,7 @@ DoorBirdPy==0.0.4
 PyISY==1.0.8
 
 # homeassistant.components.notify.html5
-PyJWT==1.5.3
+PyJWT==2.10.1
 
 # homeassistant.components.sensor.mvglive
 PyMVGLive==1.1.4
@@ -336,7 +336,7 @@ home-assistant-frontend==20171106.0
 http://github.com/tgaugry/suds-passworddigest-py3/archive/86fc50e39b4d2b8997481967d6a7fe1c57118999.zip#suds-passworddigest-py3==0.1.2a
 
 # homeassistant.components.remember_the_milk
-httplib2==0.10.3
+httplib2==0.22.0
 
 # homeassistant.components.sensor.dht
 # https://github.com/adafruit/Adafruit_Python_DHT/archive/da8cddf7fb629c1ef4f046ca44f42523c9cf2d11.zip#Adafruit_DHT==1.3.2
@@ -486,7 +486,7 @@ nsapi==2.7.4
 
 # homeassistant.components.binary_sensor.trend
 # homeassistant.components.image_processing.opencv
-numpy==1.13.3
+numpy==1.22.4
 
 # homeassistant.components.google
 oauth2client==4.0.0
@@ -558,7 +558,7 @@ proliphix==0.4.1
 prometheus_client==0.0.19
 
 # homeassistant.components.sensor.systemmonitor
-psutil==5.4.0
+psutil==5.9.8
 
 # homeassistant.components.wink
 pubnubsub-handler==1.0.2
@@ -1122,7 +1122,7 @@ websocket-client==0.37.0
 
 # homeassistant.components.spc
 # homeassistant.components.media_player.webostv
-websockets==3.2
+websockets==9.1
 
 # homeassistant.components.zigbee
 xbee-helper==0.0.7
